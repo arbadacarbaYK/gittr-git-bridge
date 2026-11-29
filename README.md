@@ -10,20 +10,20 @@ The program names are unchanged: `git-nostr-bridge`, `git-nostr-ssh`, `gn`. The 
 
 **Docs hub:** [gittr-docu](https://3un05jr4dnwh6njreq6uhzgv67st83jxi5lnpsbf8y3dkdq1qkgittr-docu.pages.gittr.space/) — what gittr is and the clickable platform map. This repo is the git bridge, not the website. Run it yourself and name that host in gittr **Settings → Relays**. The next push lists it first.
 
-**This repo’s Page:** root [`index.html`](./index.html) (same visual language as the hub). After **Push Manifest**, the site name must be 1–13 characters. The existing site is still `gitnostr`. `gittr-git-bridge` is too long for that label.
+**This repo’s Page:** root [`index.html`](./index.html) (same visual language as the hub). After **Push Manifest**, save site name `gittr-bridge`. The repo name is too long for a Pages label (13 characters).
 
 ## Where this sits (platform map)
 
-This repo is the **git server layer** — not the website and not the AI tools. **You are here = gitnostr Bridge** (`git.gittr.space`, teal). Cyan-outlined host boxes = public hostnames (teal = this repo; cyan outline = host URLs).
+This repo is the **git server layer** — not the website and not the AI tools. **You are here = gittr-git-bridge** (`git.gittr.space`, teal). Cyan-outlined host boxes = public hostnames (teal = this repo; cyan outline = host URLs).
 
-![Platform map: gitnostr Bridge at git.gittr.space](docs/platform-map.svg)
+![Platform map: gittr-git-bridge at git.gittr.space](docs/platform-map.svg)
 
 ```mermaid
 flowchart LR
   UI["gittr Client<br/>gittr.space"]
   MCP["gittr-mcp<br/>AI agents"]
   CLI["git / gn / SSH"]
-  Bridge["★ YOU ARE HERE · gitnostr Bridge<br/>git.gittr.space<br/>SSH / HTTPS · bare repos"]
+  Bridge["★ YOU ARE HERE · gittr-git-bridge<br/>git.gittr.space<br/>SSH / HTTPS · bare repos"]
   RelayGittr["gittr Pyramid relay<br/>relay.gittr.space<br/>wss · open forge + GRASP"]
   Relays["Other Nostr relays"]
   Pages["Pages / nsite<br/>pages.gittr.space"]
@@ -53,7 +53,7 @@ flowchart LR
 | Piece | Host / on gittr | Talks to this bridge how? |
 | --- | --- | --- |
 | **gittr Client** | [gittr](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr?branch=main) · `gittr.space` | Push/import → bridge API; clone URLs point at **`git.gittr.space`** |
-| **★ gitnostr (this README)** | [gitnostr](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr-git-bridge?branch=main) · **`git.gittr.space`** | **You are here** — bare repos, SSH keys (kind 52), permissions |
+| **★ gittr-git-bridge (this README)** | [gittr-git-bridge](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr-git-bridge?branch=main) · **`git.gittr.space`** | **You are here** — bare repos, SSH keys (kind 52), permissions |
 | **gittr-mcp** | [gittr-mcp](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr-mcp) | Agents push/list via HTTPS + signed Nostr headers |
 | **Pages / nsite** | [nsite-gateway](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/nsite-gateway) · **`pages.gittr.space`** | Separate — static sites from Nostr, not the git object store |
 | **Blossom** | [gittr-blossom](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr-blossom?branch=master) · **`blossom.gittr.space`** | Blob storage for Pages and Nostr git. Not git objects |
@@ -65,17 +65,17 @@ flowchart LR
 
 **Where the Code tab gets files:** latest live **30617** is the map; a forge **`source`** is the tree when present (stale files on this bridge are replaced); otherwise first non-empty `clone[]` listing. Write-up: gittr [FILE_FETCHING_INSIGHTS.md](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr?file=docs/FILE_FETCHING_INSIGHTS.md&branch=main). This repo’s piece is the **on-disk mirror**: [file-fetch-flow.md](docs/file-fetch-flow.md).
 
-## gitnostr vs ngit
+## gittr-git-bridge vs ngit
 
 They speak the same **[NIP-34](https://github.com/nostr-protocol/nips/blob/master/34.md)** language on relays (repo announcement **30617**, state **30618**, issues, PRs). They are **not the same software**.
 
-- **gitnostr** (this repo) is a **git server**. It keeps bare repos on disk and serves them over **SSH and HTTPS**. The matching website is [gittr](https://gittr.space).
+- **gittr-git-bridge** (this repo, formerly published as gitnostr) is a **git server**. It keeps bare repos on disk and serves them over **SSH and HTTPS**. The matching website is [gittr](https://gittr.space).
 - **[ngit](https://ngit.dev)** is a **CLI** plus **`git-remote-nostr`**. You clone `nostr://…`; the actual git bytes live on **[GRASP](https://ngit.dev/grasp/)** hosts (HTTPS git and a relay on the same hostname). The matching website is [gitworkshop](https://gitworkshop.dev).
 - Running a GRASP host yourself means **ngit-grasp** (Rust), not this Go bridge. Same *kind* of job (store git, speak Nostr), different protocol and **no SSH**.
 
 **Name trap:** [gitnostr.com](https://gitnostr.com) is a public **GRASP** host on the ngit stack. It is **not** this repository.
 
-| | **gitnostr** (this bridge) | **ngit** + `git-remote-nostr` |
+| | **gittr-git-bridge** (this bridge) | **ngit** + `git-remote-nostr` |
 | --- | --- | --- |
 | What it is | Git **server** you run (`git-nostr-bridge`, `git-nostr-ssh`, `gn`) | Git **client** on your laptop |
 | Day-to-day git | SSH / HTTPS (`git@git.gittr.space:<npub>/repo.git`) | `git clone nostr://<npub>/<repo>` |
