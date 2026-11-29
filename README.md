@@ -1,10 +1,10 @@
 # gittr-git-bridge
 
-**Git bridge to Nostr** for [gittr](https://gittr.space). Public home: **[arbadacarbaYK/gittr-git-bridge](https://github.com/arbadacarbaYK/gittr-git-bridge)** and **[gittr-git-bridge on gittr](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr-git-bridge?branch=main)**.
+**Git bridge to Nostr** for [gittr](https://gittr.space). Browse it on gittr: **[gittr-git-bridge](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr-git-bridge?branch=main)**.
 
-This used to be published as **gitnostr**. That name clashes with Dan Conway’s project and with the GRASP host [gitnostr.com](https://gitnostr.com). Those are not this bridge.
+This is a **git server**. It keeps bare repos on disk and serves them over **SSH and HTTPS**. The live host is **`git.gittr.space`**. The matching website is [gittr](https://gittr.space).
 
-The program names are unchanged: `git-nostr-bridge`, `git-nostr-ssh`, `gn`. The live server at `git.gittr.space` is still built from the `ui/gitnostr` folder inside the gittr website repo. This repository is the public copy. Renaming that server folder is a separate step and is not part of this publish.
+[gitnostr.com](https://gitnostr.com) is a public **GRASP** host on the ngit stack. It is **not** this repository.
 
 **Components:** `git-nostr-bridge` · `git-nostr-ssh` · `git-nostr-db` · `git-nostr-cli` (`gn`)
 
@@ -69,7 +69,7 @@ flowchart LR
 
 They speak the same **[NIP-34](https://github.com/nostr-protocol/nips/blob/master/34.md)** language on relays (repo announcement **30617**, state **30618**, issues, PRs). They are **not the same software**.
 
-- **gittr-git-bridge** (this repo, formerly published as gitnostr) is a **git server**. It keeps bare repos on disk and serves them over **SSH and HTTPS**. The matching website is [gittr](https://gittr.space).
+- **gittr-git-bridge** (this repo) is a **git server**. It keeps bare repos on disk and serves them over **SSH and HTTPS**. The matching website is [gittr](https://gittr.space).
 - **[ngit](https://ngit.dev)** is a **CLI** plus **`git-remote-nostr`**. You clone `nostr://…`; the actual git bytes live on **[GRASP](https://ngit.dev/grasp/)** hosts (HTTPS git and a relay on the same hostname). The matching website is [gitworkshop](https://gitworkshop.dev).
 - Running a GRASP host yourself means **ngit-grasp** (Rust), not this Go bridge. Same *kind* of job (store git, speak Nostr), different protocol and **no SSH**.
 
@@ -100,11 +100,9 @@ Deeper internals: [Architecture](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35
 
 **gittr forge:** [arbadacarbaYK/gittr](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr?branch=main) · [bridge setup](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr?file=docs/GIT_NOSTR_BRIDGE_SETUP.md&branch=main)
 
-**Build here (monorepo):**
+**Build:**
 
 ```bash
 make git-nostr-bridge git-nostr-ssh
 make git-nostr-cli   # gn
 ```
-
-Go module security pins (gorilla/websocket **v1.5.3+**, `golang.org/x/mod` **v0.40.0+**) must match gittr `ui/gitnostr/go.mod`. The two trees are not auto-synced. Details: [GO_MODULE_EXPLANATION.md](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gittr?file=docs/GO_MODULE_EXPLANATION.md&branch=main).
