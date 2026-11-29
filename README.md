@@ -4,8 +4,6 @@
 
 This is a **git server**. It keeps bare repos on disk and serves them over **SSH and HTTPS**. The live host is **`git.gittr.space`**. The matching website is [gittr](https://gittr.space).
 
-[gitnostr.com](https://gitnostr.com) is a public **GRASP** host on the ngit stack. It is **not** this repository.
-
 **Components:** `git-nostr-bridge` · `git-nostr-ssh` · `git-nostr-db` · `git-nostr-cli` (`gn`)
 
 **Docs hub:** [gittr-docu](https://3un05jr4dnwh6njreq6uhzgv67st83jxi5lnpsbf8y3dkdq1qkgittr-docu.pages.gittr.space/) — what gittr is and the clickable platform map. This repo is the git bridge, not the website. Run it yourself and name that host in gittr **Settings → Relays**. The next push lists it first.
@@ -72,8 +70,6 @@ They speak the same **[NIP-34](https://github.com/nostr-protocol/nips/blob/maste
 - **gittr-git-bridge** (this repo) is a **git server**. It keeps bare repos on disk and serves them over **SSH and HTTPS**. The matching website is [gittr](https://gittr.space).
 - **[ngit](https://ngit.dev)** is a **CLI** plus **`git-remote-nostr`**. You clone `nostr://…`; the actual git bytes live on **[GRASP](https://ngit.dev/grasp/)** hosts (HTTPS git and a relay on the same hostname). The matching website is [gitworkshop](https://gitworkshop.dev).
 - Running a GRASP host yourself means **ngit-grasp** (Rust), not this Go bridge. Same *kind* of job (store git, speak Nostr), different protocol and **no SSH**.
-
-**Name trap:** [gitnostr.com](https://gitnostr.com) is a public **GRASP** host on the ngit stack. It is **not** this repository.
 
 | | **gittr-git-bridge** (this bridge) | **ngit** + `git-remote-nostr` |
 | --- | --- | --- |
