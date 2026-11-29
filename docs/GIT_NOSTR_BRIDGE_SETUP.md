@@ -3,7 +3,7 @@
 Watches Nostr for repo + SSH key events; maintains bare repos and `authorized_keys`. Required for `git clone` / `git push` / `git pull` against your host.
 
 **Full stack install:** [SETUP_INSTRUCTIONS.md](SETUP_INSTRUCTIONS.md) (UI + nginx + bridge).  
-**Source:** this repository, [arbadacarbaYK/gittr-git-bridge](https://github.com/arbadacarbaYK/gittr-git-bridge). The running gittr server still builds from `ui/gitnostr` inside the gittr website repo. That folder name is unchanged.
+**Source:** this repository, [arbadacarbaYK/gittr-git-bridge](https://github.com/arbadacarbaYK/gittr-git-bridge). The live gittr server builds this same program from its own tree.
 
 ## Security
 
@@ -80,7 +80,7 @@ Bridge serves an optional HTTP listener (default **:8080**) for **`POST /api/eve
 
 ### Browser clients (gitworkshop)
 
-Newest gitworkshop lives on Nostr (`ngit clone nostr://danconwaydev.com/relay.ngit.dev/gitworkshop`). It uses vendored **git-natural-api** (not npm isomorphic-git) over smart HTTP, with optional fallback through `https://cors.isomorphic-git.org`.
+[gitworkshop](https://gitworkshop.dev) uses vendored **git-natural-api** (not npm isomorphic-git) over smart HTTP, with optional fallback through `https://cors.isomorphic-git.org`.
 
 CLI `git ls-remote` working is **not** enough. Browser clients also need:
 
