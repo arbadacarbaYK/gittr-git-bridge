@@ -8,7 +8,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/arbadacarbaYK/gitnostr"
+	"github.com/arbadacarbaYK/gittr-git-bridge"
 )
 
 type Config struct {

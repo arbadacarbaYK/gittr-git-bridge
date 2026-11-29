@@ -3,7 +3,7 @@
 Watches Nostr for repo + SSH key events; maintains bare repos and `authorized_keys`. Required for `git clone` / `git push` / `git pull` against your host.
 
 **Full stack install:** [SETUP_INSTRUCTIONS.md](SETUP_INSTRUCTIONS.md) (UI + nginx + bridge).  
-**Source:** [`ui/gitnostr/`](../../ui/gitnostr/) in this repo, or clone [arbadacarbaYK/gitnostr](https://gittr.space/npub1n2ph08n4pqz4d3jk6n2p35p2f4ldhc5g5tu7dhftfpueajf4rpxqfjhzmc/gitnostr?branch=main) — the same gitnostr project gittr runs in production.
+**Source:** this repository, [arbadacarbaYK/gittr-git-bridge](https://github.com/arbadacarbaYK/gittr-git-bridge). The running gittr server still builds from `ui/gitnostr` inside the gittr website repo. That folder name is unchanged.
 
 ## Security
 

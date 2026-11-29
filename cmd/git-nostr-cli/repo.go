@@ -12,8 +12,8 @@ import (
 	"time"
 
 	"github.com/nbd-wtf/go-nostr"
-	"github.com/arbadacarbaYK/gitnostr"
-	"github.com/arbadacarbaYK/gitnostr/protocol"
+	"github.com/arbadacarbaYK/gittr-git-bridge"
+	"github.com/arbadacarbaYK/gittr-git-bridge/protocol"
 )
 
 func repoCreate(cfg Config, pool *nostr.RelayPool) {

@@ -11,8 +11,8 @@ import (
 	"strings"
 
 	"github.com/nbd-wtf/go-nostr"
-	"github.com/arbadacarbaYK/gitnostr"
-	"github.com/arbadacarbaYK/gitnostr/bridge"
+	"github.com/arbadacarbaYK/gittr-git-bridge"
+	"github.com/arbadacarbaYK/gittr-git-bridge/bridge"
 )
 
 // ErrRepositoryNotExists is returned when a state event arrives before the repository is created.

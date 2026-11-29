@@ -1,4 +1,4 @@
-module github.com/arbadacarbaYK/gitnostr
+module github.com/arbadacarbaYK/gittr-git-bridge
 
 go 1.25.0
 

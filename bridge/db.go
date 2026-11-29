@@ -4,7 +4,7 @@ import (
 	"database/sql"
 	"fmt"
 
-	"github.com/arbadacarbaYK/gitnostr"
+	"github.com/arbadacarbaYK/gittr-git-bridge"
 	_ "modernc.org/sqlite"
 )
 

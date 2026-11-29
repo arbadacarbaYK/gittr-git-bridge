@@ -7,7 +7,7 @@ import (
 	"time"
 
 	"github.com/nbd-wtf/go-nostr"
-	"github.com/arbadacarbaYK/gitnostr"
+	"github.com/arbadacarbaYK/gittr-git-bridge"
 )
 
 func advertiseRelays(pool *nostr.RelayPool, relays []string) {

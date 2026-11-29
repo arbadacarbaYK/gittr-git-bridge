@@ -14,9 +14,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/arbadacarbaYK/gitnostr"
-	"github.com/arbadacarbaYK/gitnostr/bridge"
-	"github.com/arbadacarbaYK/gitnostr/protocol"
+	"github.com/arbadacarbaYK/gittr-git-bridge"
+	"github.com/arbadacarbaYK/gittr-git-bridge/bridge"
+	"github.com/arbadacarbaYK/gittr-git-bridge/protocol"
 	"github.com/nbd-wtf/go-nostr"
 	"github.com/nbd-wtf/go-nostr/nip19"
 )

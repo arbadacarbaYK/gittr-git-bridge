@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 
 	"github.com/nbd-wtf/go-nostr/nip19"
-	"github.com/arbadacarbaYK/gitnostr"
-	"github.com/arbadacarbaYK/gitnostr/bridge"
+	"github.com/arbadacarbaYK/gittr-git-bridge"
+	"github.com/arbadacarbaYK/gittr-git-bridge/bridge"
 )
 
 func main() {
